@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="sv">
+  <!-- ========== Head: Inställningar för sidan ========== -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Start - Kafe Hörnet</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ========== SIDHUVUD: logotyp och navigering ==========-->
+    <header class="sidhuvud">
+      <div class="container sidhuvud-rad">
+        <a href="index.html" class="logotyp">Kafe Hörnet</a>
+
+        <button
+          type="button"
+          class="menyknapp"
+          aria-expanded="false"
+          aria-controls="huvudmeny"
+        >
+          Menu ☰
+        </button>
+
+        <nav id="huvudmeny" class="huvudmeny">
+          <ul>
+            <li><a href="index.html" aria-current="page">Start</a></li>
+            <li><a href="menu.html">Meny</a></li>
+            <li><a href="booking.html">Boka bord</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      <!-- ========== HERO: välkomsttext och stor bild ========== -->
+      <section class="hero">
+        <div class="hero-text">
+          <h1>Fika som på farmors tid</h1>
+          <p>
+            Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett
+            hörn som alltid är ledigt för dig. Välkommen in.
+          </p>
+          <a href="booking.html" class="knapp">Boka bord</a>
+        </div>
+        <img
+          src="images/hero.svg"
+          alt="Kaféets hörn med fönsterbord"
+          width="1200"
+          height="900"
+        />
+      </section>
+
+      <!-- ========== VECKANS FAVORITER: tre kort ========== -->
+      <section class="favoriter">
+        <h2>Veckans favoriter</h2>
+
+        <div class="kort-rad">
+          <!-- Kort 1: Kanelbulle -->
+          <article class="kort">
+            <img
+              src="images/cinnamon-bun.svg"
+              alt="Kanelbulle"
+              width="900"
+              height="600"
+            />
+            <div class="kort-text">
+              <h3>Kanelbulle</h3>
+              <p>Kardemumma i degen, pärlsocker på toppen. Bakad kl 06.30.</p>
+              <p class="pris">38 kr</p>
+            </div>
+          </article>
+
+          <!-- Kort 2: Latte -->
+          <article class="kort">
+            <img src="images/latte.svg" alt="Latte" width="900" height="600" />
+            <div class="kort-text">
+              <h3>Latte</h3>
+              <p>
+                Dubbel espresso och skummad mjölk. Havremjölk utan extra
+                kostnad.
+              </p>
+              <p class="pris">49 kr</p>
+            </div>
+          </article>
+
+          <!-- Kort 3: Dagens soppa -->
+          <article class="kort">
+            <img
+              src="images/soup.svg"
+              alt="Dagens soppa"
+              width="900"
+              height="600"
+            />
+            <div class="kort-text">
+              <h3>Dagens soppa</h3>
+              <p>Just nu: rostad tomatsoppa med surdegsbröd och örtolja.</p>
+              <p class="pris">115 kr</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ========== ÖPPET JUST NU: ljus ruta ========== -->
+      <section class="ljus-ruta">
+        <h2>Öppet just nu</h2>
+        <p>
+          Vi har öppet måndag–fredag 07.30–18.00 och helger 09.00–17.00. Du
+          hittar oss på Hörngatan 12, två minuter från Mariatorget.
+        </p>
+        <a href="menu.html">Se hela menyn</a>
+      </section>
+    </main>
+
+    <!-- ========== SIDFOT: adress, öppettider, kontakt ========== -->
+    <footer class="sidfot">
+      <div class="container">
+        <div class="sidfot-kolumner">
+          <div>
+            <h2>Hitta hit</h2>
+            <p>
+              Hörngatan 12, 118 65 Stockholm.<br />Två minuter från Mariatorgets
+              tunnelbana.
+            </p>
+          </div>
+          <div>
+            <h2>Öppettider</h2>
+            <p>Måndag–fredag 07.30–18.00<br />Lördag–söndag 09.00–17.00</p>
+          </div>
+          <div>
+            <h2>Kontakt</h2>
+            <p>
+              <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a
+              ><br />08-123 456 78
+            </p>
+          </div>
+        </div>
+        <p class="copyright">© Kafé Hörnet 2026</p>
+      </div>
+    </footer>
+  </body>
+</html>

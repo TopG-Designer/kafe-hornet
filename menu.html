@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="sv">
+  <!-- ========== HEAD: inställningar för sidan ========== -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meny – Kafé Hörnet</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ========== SIDHUVUD: logotyp och navigering ========== -->
+    <header class="sidhuvud">
+      <div class="container sidhuvud-rad">
+        <a href="index.html" class="logotyp">Kafé Hörnet</a>
+
+        <button
+          type="button"
+          class="menyknapp"
+          aria-expanded="false"
+          aria-controls="huvudmeny"
+        >
+          Meny ☰
+        </button>
+
+        <nav id="huvudmeny" class="huvudmeny">
+          <ul>
+            <li><a href="index.html">Start</a></li>
+            <li><a href="menu.html" aria-current="page">Meny</a></li>
+            <li><a href="booking.html">Boka bord</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- ========== INTRO: rubrik och kort text ========== -->
+      <h1>Meny</h1>
+      <p>
+        Allt bakas på plats varje morgon. Säg till om du har en allergi så
+        hjälper vi dig.
+      </p>
+
+      <!-- ========== FILTERKNAPPAR: Alla / Kaffe / Bakat / Lunch ========== -->
+      <div class="filter" role="group" aria-label="Filtrera menyn">
+        <button type="button" class="filterknapp aktiv" data-filter="alla">
+          Alla
+        </button>
+        <button type="button" class="filterknapp" data-filter="kaffe">
+          Kaffe
+        </button>
+        <button type="button" class="filterknapp" data-filter="bakat">
+          Bakat
+        </button>
+        <button type="button" class="filterknapp" data-filter="lunch">
+          Lunch
+        </button>
+      </div>
+
+      <!-- ========== AVDELNING: KAFFE ========== -->
+      <section class="avdelning" data-kategori="kaffe">
+        <h2>Kaffe</h2>
+        <ul class="menylista">
+          <li>
+            <div>
+              <p>Bryggkaffe</p>
+              <p class="beskrivning">
+                Dagens bryggning från Järna Rosteri. Påtår ingår.
+              </p>
+            </div>
+            <p class="pris">35 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Espresso</p>
+              <p class="beskrivning">Dubbel.</p>
+            </div>
+            <p class="pris">32 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Cappuccino</p>
+              <p class="beskrivning">Espresso, mjölk, mjölkskum.</p>
+            </div>
+            <p class="pris">45 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Latte</p>
+              <p class="beskrivning">Dubbel espresso och skummad mjölk.</p>
+            </div>
+            <p class="pris">49 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Chai latte <span class="etikett">vegansk</span></p>
+              <p class="beskrivning">Kryddigt te med havremjölk.</p>
+            </div>
+            <p class="pris">49 kr</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ========== AVDELNING: BAKAT ========== -->
+      <section class="avdelning" data-kategori="bakat">
+        <h2>Bakat</h2>
+        <ul class="menylista">
+          <li>
+            <div>
+              <p>Kanelbulle</p>
+              <p class="beskrivning">
+                Kardemumma i degen, pärlsocker på toppen.
+              </p>
+            </div>
+            <p class="pris">38 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Kardemummabulle</p>
+              <p class="beskrivning">Vår mest sålda.</p>
+            </div>
+            <p class="pris">38 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Morotskaka <span class="etikett">vegansk</span></p>
+              <p class="beskrivning">Med frosting på cashew.</p>
+            </div>
+            <p class="pris">45 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Chokladboll</p>
+              <p class="beskrivning">Klassikern, rullad i kokos.</p>
+            </div>
+            <p class="pris">25 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Surdegsmacka</p>
+              <p class="beskrivning">
+                Rostad, med västerbottenost och picklad rödlök.
+              </p>
+            </div>
+            <p class="pris">75 kr</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ========== AVDELNING: LUNCH ========== -->
+      <section class="avdelning" data-kategori="lunch">
+        <h2>Lunch</h2>
+        <p>Serveras 11.00–14.00.</p>
+        <ul class="menylista">
+          <li>
+            <div>
+              <p>Dagens soppa <span class="etikett">vegansk</span></p>
+              <p class="beskrivning">Byts varje dag, alltid med bröd.</p>
+            </div>
+            <p class="pris">115 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Sallad med halloumi</p>
+              <p class="beskrivning">
+                Rostade rotfrukter, linser, citronvinägrett.
+              </p>
+            </div>
+            <p class="pris">129 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Toast Hörnet</p>
+              <p class="beskrivning">
+                Skinka, ost, senapskräm. Serveras med liten sallad.
+              </p>
+            </div>
+            <p class="pris">109 kr</p>
+          </li>
+          <li>
+            <div>
+              <p>Dagens paj</p>
+              <p class="beskrivning">Fråga i disken.</p>
+            </div>
+            <p class="pris">119 kr</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ========== SIDFOT: adress, öppettider, kontakt ========== -->
+    <footer class="sidfot">
+      <div class="container">
+        <div class="sidfot-kolumner">
+          <div>
+            <h2>Hitta hit</h2>
+            <p>
+              Hörngatan 12, 118 65 Stockholm.<br />Två minuter från Mariatorgets
+              tunnelbana.
+            </p>
+          </div>
+          <div>
+            <h2>Öppettider</h2>
+            <p>Måndag–fredag 07.30–18.00<br />Lördag–söndag 09.00–17.00</p>
+          </div>
+          <div>
+            <h2>Kontakt</h2>
+            <p>
+              <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a
+              ><br />08-123 456 78
+            </p>
+          </div>
+        </div>
+        <p class="copyright">© Kafé Hörnet 2026</p>
+      </div>
+    </footer>
+  </body>
+</html>

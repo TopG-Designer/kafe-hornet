@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="sv">
+  <!-- ========== HEAD: inställningar för sidan ========== -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Boka bord – Kafé Hörnet</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ========== SIDHUVUD: logotyp och navigering ========== -->
+    <header class="sidhuvud">
+      <div class="container sidhuvud-rad">
+        <a href="index.html" class="logotyp">Kafé Hörnet</a>
+
+        <button
+          type="button"
+          class="menyknapp"
+          aria-expanded="false"
+          aria-controls="huvudmeny"
+        >
+          Meny ☰
+        </button>
+
+        <nav id="huvudmeny" class="huvudmeny">
+          <ul>
+            <li><a href="index.html">Start</a></li>
+            <li><a href="menu.html">Meny</a></li>
+            <li><a href="booking.html" aria-current="page">Boka bord</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container boka-layout">
+      <!-- ========== VÄNSTER SIDA: formulär och bekräftelse ========== -->
+      <div class="boka-vanster">
+        <div id="bokningsdel">
+          <!-- ========== INTRO: rubrik och kort text ========== -->
+          <h1>Boka bord</h1>
+          <p>
+            Fyll i formuläret så bekräftar vi via e-post inom en timme under
+            öppettid. Sällskap över 8 personer: ring oss.
+          </p>
+
+          <!-- ========== FORMULÄRET ========== -->
+          <form id="bokningsformular" novalidate>
+            <!-- Fält: Namn -->
+            <div class="falt">
+              <label for="namn">Namn</label>
+              <input
+                type="text"
+                id="namn"
+                name="namn"
+                required
+                aria-describedby="namn-fel"
+              />
+              <p class="felmeddelande" id="namn-fel"></p>
+            </div>
+
+            <!-- Fält: E-post -->
+            <div class="falt">
+              <label for="epost">E-post</label>
+              <input
+                type="email"
+                id="epost"
+                name="epost"
+                required
+                aria-describedby="epost-fel"
+              />
+              <p class="felmeddelande" id="epost-fel"></p>
+            </div>
+
+            <!-- Fält: Datum -->
+            <div class="falt">
+              <label for="datum">Datum</label>
+              <input
+                type="date"
+                id="datum"
+                name="datum"
+                required
+                aria-describedby="datum-fel"
+              />
+              <p class="felmeddelande" id="datum-fel"></p>
+            </div>
+
+            <!-- Fält: Tid -->
+            <div class="falt">
+              <label for="tid">Tid</label>
+              <select id="tid" name="tid">
+                <option>09:00</option>
+                <option>10:00</option>
+                <option>11:00</option>
+                <option>12:00</option>
+                <option>13:00</option>
+                <option>14:00</option>
+                <option>15:00</option>
+                <option>16:00</option>
+              </select>
+            </div>
+
+            <!-- Fält: Antal personer -->
+            <div class="falt">
+              <label for="antal">Antal personer</label>
+              <input
+                type="number"
+                id="antal"
+                name="antal"
+                min="1"
+                max="8"
+                required
+                aria-describedby="antal-fel"
+              />
+              <p class="felmeddelande" id="antal-fel"></p>
+            </div>
+
+            <!-- Fält: Meddelande (frivilligt) -->
+            <div class="falt">
+              <label for="meddelande">Meddelande (frivilligt)</label>
+              <textarea id="meddelande" name="meddelande" rows="5"></textarea>
+            </div>
+
+            <!-- Skicka-knapp -->
+            <button type="submit" class="knapp">Skicka bokning</button>
+          </form>
+        </div>
+
+        <!-- ========== BEKRÄFTELSE: grön ruta (dold från början) ========== -->
+        <div id="bekraftelse" class="bekraftelse" role="status" hidden></div>
+      </div>
+
+      <!-- ========== BRA ATT VETA: ruta bredvid formuläret ========== -->
+      <aside class="ljus-ruta bra-att-veta">
+        <h2>Bra att veta</h2>
+        <ul>
+          <li>Bordet hålls i 15 minuter efter bokad tid.</li>
+          <li>Vi har barnstolar och plats för barnvagn.</li>
+          <li>Hundar är välkomna på uteserveringen.</li>
+        </ul>
+      </aside>
+    </main>
+
+    <!-- ========== SIDFOT: adress, öppettider, kontakt ========== -->
+    <footer class="sidfot">
+      <div class="container">
+        <div class="sidfot-kolumner">
+          <div>
+            <h2>Hitta hit</h2>
+            <p>
+              Hörngatan 12, 118 65 Stockholm.<br />Två minuter från Mariatorgets
+              tunnelbana.
+            </p>
+          </div>
+          <div>
+            <h2>Öppettider</h2>
+            <p>Måndag–fredag 07.30–18.00<br />Lördag–söndag 09.00–17.00</p>
+          </div>
+          <div>
+            <h2>Kontakt</h2>
+            <p>
+              <a href="mailto:hej@kafehornet.example">hej@kafehornet.example</a
+              ><br />08-123 456 78
+            </p>
+          </div>
+        </div>
+        <p class="copyright">© Kafé Hörnet 2026</p>
+      </div>
+    </footer>
+  </body>
+</html>

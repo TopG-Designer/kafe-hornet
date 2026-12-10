@@ -1,0 +1,451 @@
+/* =========================================================
+   KAFÉ HÖRNET – style.css
+   1. Färger
+   2. Grundinställningar
+   3. Rubriker, text och länkar
+   4. Knappar
+   5. Sidhuvud
+   6. Hero och kort (startsidan)
+   7. Ljus ruta
+   8. Meny (menu.html)
+   9. Formulär (booking.html)
+   10. Sidfot
+   ========================================================= */
+
+/* ========== 1. FÄRGER (från designdokumentet) ========== */
+:root {
+  --bakgrund: #fbf7f2;
+  --text: #2b2118;
+  --gra-text: #6b5d52;
+  --accent: #b5502b;
+  --accent-mork: #8f3e20;
+  --gron: #5e7f5a;
+  --ljus-ruta: #f1e8dc;
+  --ram: #e6dccf;
+  --fel: #c0392b;
+}
+
+/* ========== 2. GRUNDINSTÄLLNINGAR ========== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bakgrund);
+  color: var(--text);
+  font-family: system-ui, Helvetica, Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Max 1100 px innehåll + 24 px marginal på varje sida */
+.container {
+  max-width: 1148px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+main.container {
+  padding-top: 64px;
+  padding-bottom: 96px;
+}
+
+/* ========== 3. RUBRIKER, TEXT OCH LÄNKAR ========== */
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+
+h1 {
+  font-size: 3rem;
+}
+h2 {
+  font-size: 2.25rem;
+}
+h3 {
+  font-size: 1.35rem;
+}
+
+p {
+  margin: 0 0 16px;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-mork);
+}
+
+.pris {
+  color: var(--accent);
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+/* ========== 4. KNAPPAR ========== */
+.knapp {
+  display: inline-block;
+  background: var(--accent);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.knapp:hover {
+  background: var(--accent-mork);
+  color: white;
+}
+
+/* ========== 5. SIDHUVUD ========== */
+.sidhuvud {
+  border-bottom: 1px solid var(--ram);
+  padding: 24px 0;
+}
+
+.logotyp {
+  font-family: Georgia, serif;
+  font-size: 1.75rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.huvudmeny ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.huvudmeny a {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* Understrykning på sidan man är på */
+.huvudmeny a[aria-current="page"] {
+  border-bottom: 3px solid var(--accent);
+}
+
+/* ========== 6. HERO OCH KORT (startsidan) ========== */
+.hero {
+  margin-bottom: 96px;
+}
+
+.hero img {
+  border-radius: 12px;
+}
+
+.favoriter {
+  margin-bottom: 96px;
+}
+
+.kort {
+  background: white;
+  border: 1px solid var(--ram);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.kort-text {
+  padding: 20px 24px;
+}
+
+/* ========== 7. LJUS RUTA ========== */
+.ljus-ruta {
+  background: var(--ljus-ruta);
+  border-radius: 12px;
+  padding: 40px;
+}
+
+/* ========== 8. MENY (menu.html) ========== */
+.filter {
+  margin-bottom: 32px;
+}
+
+.filterknapp {
+  background: white;
+  color: var(--text);
+  border: 1px solid var(--ram);
+  border-radius: 30px;
+  padding: 8px 20px;
+  font: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.filterknapp.aktiv {
+  background: var(--text);
+  color: white;
+}
+
+.avdelning {
+  margin-bottom: 48px;
+}
+
+.menylista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menylista li {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--ram);
+}
+
+.menylista p {
+  margin: 0;
+}
+
+.menylista .beskrivning {
+  color: var(--gra-text);
+  font-size: 1rem;
+}
+
+.etikett {
+  display: inline-block;
+  background: var(--gron);
+  color: white;
+  font-size: 0.8rem;
+  border-radius: 20px;
+  padding: 0 12px;
+  margin-left: 8px;
+}
+
+/* ========== 9. FORMULÄR (booking.html) ========== */
+.falt {
+  margin-bottom: 24px;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 14px;
+  font: inherit;
+  background: white;
+  color: var(--text);
+  border: 1px solid #bfb2a3;
+  border-radius: 8px;
+}
+
+/* Röd ram och text vid fel (används av JavaScript) */
+input.fel {
+  border-color: var(--fel);
+}
+
+.felmeddelande {
+  color: var(--fel);
+  font-size: 1rem;
+  margin: 4px 0 0;
+}
+
+/* Grön bekräftelseruta */
+.bekraftelse {
+  background: #e4eee3;
+  color: #2f4a2d;
+  border: 1px solid var(--gron);
+  border-radius: 12px;
+  padding: 32px;
+}
+
+/* ========== 10. SIDFOT ========== */
+.sidfot {
+  background: var(--ljus-ruta);
+  padding: 48px 0 24px;
+  font-size: 1rem;
+}
+
+.sidfot h2 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+}
+
+.copyright {
+  color: var(--gra-text);
+  font-size: 0.9rem;
+}
+
+/* ========== 11. LAYOUT PÅ DATOR (flexbox) ========== */
+
+/* Sidhuvud: logotyp till vänster, länkar till höger */
+.sidhuvud-rad {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.huvudmeny ul {
+  display: flex;
+  gap: 40px;
+}
+
+/* Menyknappen syns bara på mobil */
+.menyknapp {
+  display: none;
+}
+
+/* Hero: text till vänster, bild till höger */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 64px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+}
+
+.hero img {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Tre kort bredvid varandra */
+.kort-rad {
+  display: flex;
+  gap: 32px;
+}
+
+.kort {
+  flex: 1;
+}
+
+/* Meny: namn till vänster, pris till höger */
+.menylista li {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+/* Boka bord: formulär till vänster, "Bra att veta" till höger */
+.boka-layout {
+  display: flex;
+  align-items: flex-start;
+  gap: 72px;
+}
+
+.boka-vanster {
+  flex: 1;
+}
+
+.bra-att-veta {
+  width: 34%;
+}
+
+.bra-att-veta ul {
+  margin: 0;
+  padding-left: 24px;
+}
+
+/* Sidfot: tre kolumner */
+.sidfot-kolumner {
+  display: flex;
+  gap: 32px;
+}
+
+.sidfot-kolumner > div {
+  flex: 1;
+}
+
+/* ========== 12. MOBIL (skärmar under 700 px) ========== */
+@media (max-width: 699px) {
+  /* Mindre rubriker */
+  h1,
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  h2 {
+    font-size: 1.9rem;
+  }
+
+  main.container {
+    padding-top: 32px;
+    padding-bottom: 64px;
+  }
+
+  /* Visa menyknappen */
+  .menyknapp {
+    display: block;
+    background: transparent;
+    color: var(--text);
+    border: 1px solid var(--ram);
+    border-radius: 8px;
+    padding: 8px 18px;
+    font: inherit;
+    cursor: pointer;
+  }
+
+  /* Dölj länkarna tills man klickar på knappen */
+  .huvudmeny {
+    display: none;
+    width: 100%;
+  }
+
+  /* Klassen "oppen" läggs till med JavaScript */
+  .huvudmeny.oppen {
+    display: block;
+  }
+
+  .huvudmeny ul {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding-top: 16px;
+  }
+
+  /* Stapla allt under varandra */
+  .hero,
+  .kort-rad,
+  .boka-layout,
+  .sidfot-kolumner {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero {
+    gap: 24px;
+    margin-bottom: 64px;
+  }
+
+  .boka-layout {
+    gap: 48px;
+  }
+
+  .bra-att-veta {
+    width: 100%;
+  }
+
+  .ljus-ruta {
+    padding: 28px;
+  }
+}
